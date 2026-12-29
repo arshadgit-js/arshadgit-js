@@ -35,8 +35,6 @@ root@github:~$ cat about.txt
 
 | Module | What it does | Stack |
 |:--|:--|:--|
-| `bottle` | Voice assistant with a wake word that opens apps and websites and answers questions (in progress) | Python, Gemini API |
-| `webhook_receiver` | Verifies GitHub HMAC signatures and logs event summaries | FastAPI |
 | `items_api` | REST API with JSON storage and a CLI client | FastAPI |
 | `sql_ops` | Student Management, Expense Tracker, E-commerce, Sales Analytics | PostgreSQL |
 
