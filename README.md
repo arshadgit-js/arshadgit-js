@@ -1,94 +1,217 @@
-# 👨‍💻 Arshad Ahmed Khan
+\<!-- ═══════════════════════════════════════════════════════════════ -->
 
-\<h3 align="center">   ⚡ Student | Developer | Tech Enthusiast ⚡ \</h3>
+\<!--                  ARSHAD AHMED KHAN                            -->
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00FF99&center=true&vCenter=true&width=600&lines=Hello%2C+World!+%F0%9F%91%8B;Python+Developer+%F0%9F%90%8D;API+%26+Backend+Developer+%F0%9F%9A%80;Always+Learning+Something+New+%F0%9F%92%BB](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3000\&pause=1000\&color=00FF99\&center=true\&vCenter=true\&width=600\&lines=Hello%2C+World!+%F0%9F%91%8B;Python+Developer+%F0%9F%90%8D;API+%26+Backend+Developer+%F0%9F%9A%80;Always+Learning+Something+New+%F0%9F%92%BB)" alt="Typing SVG" /> \</p>
+\<!--                    GITHUB PROFILE                             -->
+
+\<!-- ═══════════════════════════════════════════════════════════════ -->
+
+\<div align="center">
+
+```text
+ █████╗ ██████╗ ███████╗██╗  ██╗ █████╗ ██████╗
+██╔══██╗██╔══██╗██╔════╝██║  ██║██╔══██╗██╔══██╗
+███████║██████╔╝███████╗███████║███████║██║  ██║
+██╔══██║██╔══██╗╚════██║██╔══██║██╔══██║██║  ██║
+██║  ██║██║  ██║███████║██║  ██║██║  ██║██████╔╝
+╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═════╝
+```
+
+# `ARSHAD AHMED KHAN`
+
+### `STUDENT` // `DEVELOPER` // `PROBLEM SOLVER`
+
+\<img src="[https://img.shields.io/badge/SYSTEM-ONLINE-00FF41?style=for-the-badge&labelColor=050505](https://img.shields.io/badge/SYSTEM-ONLINE-00FF41?style=for-the-badge\&labelColor=050505)" />
+\<img src="[https://img.shields.io/badge/STATUS-LEARNING-00FF41?style=for-the-badge&labelColor=050505](https://img.shields.io/badge/STATUS-LEARNING-00FF41?style=for-the-badge\&labelColor=050505)" />
+\<img src="[https://img.shields.io/badge/MODE-BUILDING-00FF41?style=for-the-badge&labelColor=050505](https://img.shields.io/badge/MODE-BUILDING-00FF41?style=for-the-badge\&labelColor=050505)" />
+
+\<br/>
+
+`BUILDING THE FUTURE, ONE LINE AT A TIME.`
+
+\</div>
 
 ---
 
-### 🖥️ `whoami`
+## `01 / IDENTITY`
 
 ```bash
-┌──(arshad㉿github)-[~]
-└─$ whoami
-
-Arshad Ahmed Khan
+┌──[ arshad@github ]─────────────────────────────┐
+│                                                │
+│  $ sudo identify --user                        │
+│                                                │
+│  USER       : Arshad Ahmed Khan                │
+│  OCCUPATION : Student & Developer              │
+│  FOCUS      : Backend Engineering              │
+│  LANGUAGE   : Python / C++                     │
+│  DATABASE   : PostgreSQL                       │
+│  FRAMEWORK  : FastAPI                          │
+│  STATUS     : Constantly evolving              │
+│                                                │
+│  $ echo "Never stop building."                 │
+│  Never stop building.                          │
+│                                                │
+└────────────────────────────────────────────────┘
 ```
 
-- 🎓 Student & Developer
-- 💻 Passionate about programming and backend development.
-- 🐍 Exploring Python and modern API development.
-- ⚡ Building projects and learning new technologies.
-- 🔐 Interested in technology, problem-solving, and innovation.
-- 🎯 Goal: Learn, Build, Improve, Repeat.
+I'm a student and developer exploring the world of software engineering, backend development, APIs and databases.
+
+I enjoy turning ideas into functional software, understanding how systems work behind the scenes, and continuously improving my engineering skills.
+
+> I don't just want to write code. I want to understand what happens behind every line.
 
 ---
 
-### ⚙️ Tech Stack & Tools
+## `02 / TECH ARSENAL`
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,cpp,fastapi,postgres,git,github,vscode,linux&theme=dark](https://skillicons.dev/icons?i=python,cpp,fastapi,postgres,git,github,vscode,linux\&theme=dark)" /> \</p>
+\<div align="center">
 
-**Languages & Technologies**
+### `PROGRAMMING LANGUAGES`
 
-- Python
-- C++
-- FastAPI
-- REST APIs
-- PostgreSQL
+\<img src="[https://img.shields.io/badge/Python-00FF41?style=for-the-badge&logo=python&logoColor=black](https://img.shields.io/badge/Python-00FF41?style=for-the-badge\&logo=python\&logoColor=black)" />
+\<img src="[https://img.shields.io/badge/C++-00FF41?style=for-the-badge&logo=cplusplus&logoColor=black](https://img.shields.io/badge/C++-00FF41?style=for-the-badge\&logo=cplusplus\&logoColor=black)" />
 
----
+### `BACKEND & API ENGINEERING`
 
-### 📊 GitHub Analytics
+\<img src="[https://img.shields.io/badge/FastAPI-00FF41?style=for-the-badge&logo=fastapi&logoColor=black](https://img.shields.io/badge/FastAPI-00FF41?style=for-the-badge\&logo=fastapi\&logoColor=black)" /> \<img src="[https://img.shields.io/badge/REST%20APIs-00FF41?style=for-the-badge&logo=postman&logoColor=black](https://img.shields.io/badge/REST%20APIs-00FF41?style=for-the-badge\&logo=postman\&logoColor=black)" />
 
-\<p align="center">
-&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=arshadgit-js&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117](https://github-readme-stats.vercel.app/api?username=arshadgit-js\&show_icons=true\&theme=chartreuse-dark\&hide_border=true\&bg_color=0D1117)" />
-\</p>
+### `DATABASE`
 
-\<p align="center">
-&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=arshadgit-js&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117](https://github-readme-stats.vercel.app/api/top-langs/?username=arshadgit-js\&layout=compact\&theme=chartreuse-dark\&hide_border=true\&bg_color=0D1117)" />
-\</p>
+\<img src="[https://img.shields.io/badge/PostgreSQL-00FF41?style=for-the-badge&logo=postgresql&logoColor=black](https://img.shields.io/badge/PostgreSQL-00FF41?style=for-the-badge\&logo=postgresql\&logoColor=black)" />
 
----
+### `DEVELOPER TOOLKIT`
 
-### 🐍 Contribution Activity
+\<img src="[https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=00FF41](https://img.shields.io/badge/Git-161B22?style=for-the-badge\&logo=git\&logoColor=00FF41)" />
+\<img src="[https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=00FF41](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge\&logo=github\&logoColor=00FF41)" />
+\<img src="[https://img.shields.io/badge/VS%20Code-161B22?style=for-the-badge&logo=visualstudiocode&logoColor=00FF41](https://img.shields.io/badge/VS%20Code-161B22?style=for-the-badge\&logo=visualstudiocode\&logoColor=00FF41)" />
+\<img src="[https://img.shields.io/badge/Linux-161B22?style=for-the-badge&logo=linux&logoColor=00FF41](https://img.shields.io/badge/Linux-161B22?style=for-the-badge\&logo=linux\&logoColor=00FF41)" />
 
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake" />
-\</p>
+\</div>
 
 ---
 
-### 🌐 Connect With Me
-
-\<p align="left">
-&#x20; \<a href="[https://github.com/arshadgit-js](https://github.com/arshadgit-js)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00FF99](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge\&logo=github\&logoColor=00FF99)" />
-&#x20; \</a>
-\</p>
-
----
-
-### 💡 Developer Mindset
+## `03 / CURRENT OPERATIONS`
 
 ```python
-class Developer:
+class Arshad:
+
     def __init__(self):
         self.name = "Arshad Ahmed Khan"
-        self.role = "Student & Developer"
-        self.languages = ["Python", "C++"]
-        self.interests = ["APIs", "FastAPI", "PostgreSQL"]
 
-    def motto(self):
-        return "Code. Debug. Learn. Repeat."
+        self.interests = [
+            "Backend Development",
+            "API Engineering",
+            "Database Systems",
+            "Problem Solving",
+            "Software Development"
+        ]
 
-me = Developer()
-print(me.motto())
+        self.stack = {
+            "language": ["Python", "C++"],
+            "framework": ["FastAPI"],
+            "database": ["PostgreSQL"]
+        }
+
+        self.current_mode = "LEARNING + BUILDING"
+
+    def mission(self):
+        return "Turn knowledge into real-world projects."
+
+
+developer = Arshad()
+print(developer.mission())
 ```
 
-\<h3 align="center">
-&#x20; \<code>while(alive) { learn(); build(); grow(); }\</code>
-\</h3>
+**ACTIVE OBJECTIVES**
 
-\<p align="center">   ⚡ Thanks for visiting my profile! Keep coding and keep growing. ⚡ \</p>
+- [x] Learn programming fundamentals.
+- [x] Explore Python and C++.
+- [x] Explore backend development.
+- [ ] Build more real-world API projects.
+- [ ] Master database design and optimization.
+- [ ] Develop production-ready applications.
+- [ ] Keep pushing technical boundaries.
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=00FF99&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=00FF99\&height=100\&section=footer)" width="100%" /> \</p>
+---
+
+## `04 / ENGINEERING PHILOSOPHY`
+
+\<div align="center">
+
+```text
+       THINK  →  CODE  →  DEBUG
+          ↑                 ↓
+       IMPROVE ←  LEARN  ← BUILD
+```
+
+**NO SHORTCUTS. NO LIMITS. JUST PROGRESS.**
+
+\</div>
+
+| Principle | Meaning                            |
+| :-------- | :--------------------------------- |
+| `01`      | Understand before implementing     |
+| `02`      | Write clean, maintainable code     |
+| `03`      | Debug instead of giving up         |
+| `04`      | Build projects, not just tutorials |
+| `05`      | Learn something new every day      |
+
+---
+
+## `05 / GITHUB ACTIVITY`
+
+\<div align="center">
+
+\<img src="[https://img.shields.io/badge/GitHub-Developer-00FF41?style=for-the-badge&logo=github&logoColor=black&labelColor=050505](https://img.shields.io/badge/GitHub-Developer-00FF41?style=for-the-badge\&logo=github\&logoColor=black\&labelColor=050505)" />
+
+\<br/>\<br/>
+
+**Explore my repositories and follow my development journey.**
+
+\<a href="[https://github.com/arshadgit-js?tab=repositories](https://github.com/arshadgit-js?tab=repositories)">
+&#x20; \<img src="[https://img.shields.io/badge/EXPLORE-REPOSITORIES-00FF41?style=for-the-badge&logo=github&logoColor=black](https://img.shields.io/badge/EXPLORE-REPOSITORIES-00FF41?style=for-the-badge\&logo=github\&logoColor=black)" />
+\</a>
+
+\<a href="[https://github.com/arshadgit-js](https://github.com/arshadgit-js)">
+&#x20; \<img src="[https://img.shields.io/badge/VISIT-PROFILE-00FF41?style=for-the-badge&logo=github&logoColor=black](https://img.shields.io/badge/VISIT-PROFILE-00FF41?style=for-the-badge\&logo=github\&logoColor=black)" />
+\</a>
+
+\</div>
+
+---
+
+## `06 / CONNECT`
+
+\<div align="center">
+
+\<a href="[https://github.com/arshadgit-js](https://github.com/arshadgit-js)">
+&#x20; \<img src="[https://img.shields.io/badge/GITHUB-ARSHADGIT--JS-00FF41?style=for-the-badge&logo=github&logoColor=black&labelColor=050505](https://img.shields.io/badge/GITHUB-ARSHADGIT--JS-00FF41?style=for-the-badge\&logo=github\&logoColor=black\&labelColor=050505)" />
+\</a>
+
+\<br/>\<br/>
+
+**Open to learning, collaboration and building interesting things.**
+
+\</div>
+
+---
+
+\<div align="center">
+
+```text
+╔══════════════════════════════════════════════╗
+║                                              ║
+║       ACCESS GRANTED. KEEP BUILDING.         ║
+║                                              ║
+║          [ SYSTEM: NEVER GIVE UP ]           ║
+║                                              ║
+╚══════════════════════════════════════════════╝
+```
+
+### `THANKS FOR ENTERING MY DIGITAL SPACE.`
+
+**`// CODE. CREATE. CONQUER.`**
+
+\<sub>Crafted by Arshad Ahmed Khan • © 2026\</sub>
+
+\</div>
